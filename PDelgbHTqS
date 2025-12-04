@@ -1,0 +1,19 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+shapes = ['circle', 'square', 'triangle', 'rectangle']
+numbers = [1, 2, 3, 4, 5]
+
+def generate_pattern():
+    color = random.choice(colors)
+    shape = random.choice(shapes)
+    number = random.choice(numbers)
+
+    pattern = f'A {color} {shape} with {number} sides'
+
+    return pattern
+
+for _ in range(10):
+    print(generate_pattern())
+```
